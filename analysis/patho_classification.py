@@ -12,6 +12,7 @@ def get_hyperparameter_grid(model_name: str) -> dict:
     LOW_DIM_MODELS = ['hyena', 'cadph', 'hyena_long', 'cadph_long', 'dnabert2', 'grover', 'ntv2']
     HIGH_DIM_MODELS = ['enformer_hidden', 'enformer_output', 'alpha', 'sei_hidden', 'sei_output']
     
+    
     if model_name in HIGH_DIM_MODELS:
         return {
             'n_estimators': [100, 200, 400],

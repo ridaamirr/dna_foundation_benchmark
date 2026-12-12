@@ -14,7 +14,7 @@ project_dir = ".."
 input_csv_path = f"{project_dir}/data_processed/pathogenic/seqs_pathogenic_medium.csv"
 output_dir = f"{project_dir}/data_processed/pathogenic"
 
-checkpoint = "Path/to/the/downloaded/model/checkpoint"
+checkpoint = "E:/FAST/Thesis/models/ntv2_500m"
 INPUT_SEQUENCE_LENGTH = 6000
 MAX_LENGTH = 1000
 BATCH_SIZE = 32

@@ -8,7 +8,7 @@ import gc
 
 
 project_dir = ".."
-checkpoint = "Path/to/the/downloaded/model/checkpoint"
+checkpoint = "E:/FAST/Thesis/models/ntv2_500m"
 INPUT_SEQUENCE_LENGTH = 6000
 MAX_LENGTH = 1000
 BATCH_SIZE = 32

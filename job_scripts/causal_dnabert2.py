@@ -8,7 +8,7 @@ import gc
 
 
 project_dir = ".."
-checkpoint = "Path/to/the/downloaded/model/checkpoint"
+checkpoint = "E:\FAST\Thesis\models\dnabert2"
 INPUT_SEQUENCE_LENGTH = 6000
 MAX_LENGTH = 1500
 BATCH_SIZE = 64
@@ -100,7 +100,8 @@ model.to(device)
 model.eval()
 print(f"Model loaded successfully on device: {device}")
 
-folders = ['ipaqtl', 'paqtl', 'sqtl', 'eqtl']
+#folders = ['ipaqtl', 'paqtl', 'sqtl', 'eqtl']
+folders = ['sqtl', 'eqtl']
 file_types = ['neg', 'pos']
 
 for folder in folders:

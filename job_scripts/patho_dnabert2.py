@@ -12,7 +12,7 @@ project_dir = ".."
 input_csv_path = f"{project_dir}/data_processed/pathogenic/seqs_pathogenic_medium.csv"
 output_dir = f"{project_dir}/data_processed/pathogenic"
 
-checkpoint = "Path/to/the/downloaded/model/checkpoint"
+checkpoint = "E:\FAST\Thesis\models\dnabert2"
 INPUT_SEQUENCE_LENGTH = 6000
 MAX_LENGTH = 1500
 BATCH_SIZE = 64
